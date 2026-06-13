@@ -1,0 +1,9 @@
+{
+  "customers_with_orders": 94989,
+  "cohort_months": 23,
+  "month1_retention_pct": 5.2,
+  "avg_12m_ltv_brl": 161.15,
+  "best_cohort_month": "2017-01-01",
+  "best_cohort_12m_ltv_brl": 184.45,
+  "best_cohort_ltv_lift_pct": 14.5
+}
